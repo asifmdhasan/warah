@@ -1,0 +1,6 @@
+@extends('layouts.admin')
+@section('title','Orders | Warah Admin')
+@section('page-heading','Orders')
+@section('content')
+<div class="admin-title-row"><h1>Orders</h1></div><form class="admin-toolbar" method="get"><select name="status"><option value="">All statuses</option>@foreach(['pending','confirmed','processing','shipped','delivered','cancelled'] as $status)<option value="{{ $status }}" @selected(request('status')===$status)>{{ ucfirst($status) }}</option>@endforeach</select><button class="admin-btn">Filter</button></form><div class="table-responsive"><table class="admin-table"><thead><tr><th>ORDER</th><th>DATE</th><th>CUSTOMER</th><th>PHONE</th><th>TOTAL</th><th>STATUS</th><th></th></tr></thead><tbody>@forelse($orders as $order)<tr><td>{{ $order->order_number }}</td><td>{{ $order->created_at->format('d M Y') }}</td><td>{{ $order->customer_name }}</td><td>{{ $order->phone }}</td><td>৳{{ number_format($order->total) }}</td><td><span class="admin-status">{{ $order->status }}</span></td><td><a href="{{ route('admin.orders.show',$order) }}">Manage</a></td></tr>@empty<tr><td colspan="7" class="text-center">No orders yet.</td></tr>@endforelse</tbody></table></div>{{ $orders->links() }}
+@endsection
