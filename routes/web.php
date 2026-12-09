@@ -8,7 +8,8 @@ use App\Http\Controllers\CheckoutController;
 use App\Http\Controllers\StorefrontController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', [StorefrontController::class, 'home'])->name('home');
+Route::view('/', 'store.coming-soon')->name('home');
+Route::get('/homepage', [StorefrontController::class, 'home'])->name('store.homepage');
 Route::get('/shop', [StorefrontController::class, 'products'])->name('store.products');
 Route::get('/shop/{product:slug}', [StorefrontController::class, 'product'])->name('store.product');
 Route::post('/appointments', [AppointmentController::class, 'store'])->name('appointments.store');

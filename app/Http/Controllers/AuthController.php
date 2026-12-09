@@ -19,7 +19,7 @@ class AuthController extends Controller
             return back()->withErrors(['email' => 'The email or password is incorrect.'])->onlyInput('email');
         }
         $request->session()->regenerate();
-        return redirect()->intended(route('home'));
+        return redirect()->intended(route('store.homepage'));
     }
 
     public function register(Request $request)
@@ -28,7 +28,7 @@ class AuthController extends Controller
         $user = User::create(['name' => $data['name'], 'email' => $data['email'], 'phone' => $data['phone'] ?? null, 'password' => Hash::make($data['password'])]);
         Auth::login($user);
         $request->session()->regenerate();
-        return redirect()->route('home')->with('success', 'Your Warah account is ready.');
+        return redirect()->route('store.homepage')->with('success', 'Your Warah account is ready.');
     }
 
     public function logout(Request $request)
@@ -36,6 +36,6 @@ class AuthController extends Controller
         Auth::logout();
         $request->session()->invalidate();
         $request->session()->regenerateToken();
-        return redirect()->route('home');
+        return redirect()->route('store.homepage');
     }
 }
