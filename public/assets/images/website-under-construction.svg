@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="42" y1="34" x2="960" y2="986" gradientUnits="userSpaceOnUse"><stop stop-color="#EAE3D7"/><stop offset="1" stop-color="#C7BBA8"/></linearGradient>
+    <linearGradient id="screen" x1="260" y1="220" x2="774" y2="730" gradientUnits="userSpaceOnUse"><stop stop-color="#FBF9F4"/><stop offset="1" stop-color="#E6DED1"/></linearGradient>
+    <filter id="shadow" x="125" y="112" width="760" height="755" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1000v1000H0z"/>
+  <circle cx="860" cy="183" r="170" fill="#D7CBB9" opacity=".55"/><circle cx="158" cy="858" r="235" fill="#B8AA95" opacity=".26"/>
+  <path d="M0 744c177-88 282-35 421-84 161-56 347-61 579 44v296H0V744Z" fill="#B9AA94" opacity=".52"/>
+  <ellipse cx="505" cy="793" rx="330" ry="52" fill="#4A4035" opacity=".2" filter="url(#shadow)"/>
+  <rect x="193" y="162" width="614" height="471" rx="22" fill="#3A332B"/>
+  <rect x="210" y="179" width="580" height="437" rx="12" fill="url(#screen)"/>
+  <path d="M222 179h556a12 12 0 0 1 12 12v35H210v-35a12 12 0 0 1 12-12Z" fill="#F1EDE5"/>
+  <circle cx="234" cy="207" r="5" fill="#B88169"/><circle cx="253" cy="207" r="5" fill="#D5B376"/><circle cx="272" cy="207" r="5" fill="#82927B"/>
+  <rect x="372" y="196" width="258" height="20" rx="10" fill="#E0D9CD"/>
+  <text x="250" y="276" fill="#776B5C" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">WARAH · THE HOUSE OF CRAFT</text>
+  <path d="M250 306h205" stroke="#51463A" stroke-width="3"/><path d="M250 318h147" stroke="#51463A" stroke-width="3"/>
+  <rect x="250" y="347" width="214" height="132" rx="4" fill="#D4C8B6"/>
+  <path d="M250 453c39-56 66-43 94-78 26-32 56-19 120 41v63H250v-26Z" fill="#827D68"/>
+  <circle cx="411" cy="379" r="17" fill="#B78C69"/>
+  <rect x="487" y="352" width="245" height="9" rx="4.5" fill="#A49A8A"/><rect x="487" y="374" width="210" height="7" rx="3.5" fill="#D0C7B9"/><rect x="487" y="392" width="231" height="7" rx="3.5" fill="#D0C7B9"/>
+  <rect x="487" y="429" width="123" height="31" rx="15.5" fill="#5A5145"/><text x="506" y="449" fill="#FFFDF8" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.5">COMING SOON</text>
+  <rect x="487" y="479" width="245" height="9" rx="4.5" fill="#A49A8A"/><rect x="487" y="501" width="198" height="7" rx="3.5" fill="#D0C7B9"/>
+  <path d="M151 653h698l-66 72H216l-65-72Z" fill="#5B5145"/><path d="M235 650h529l-46 47H281l-46-47Z" fill="#897D6E"/><path d="M436 669h126l-11 13h-104l-11-13Z" fill="#C4B9A8"/>
+  <path d="M306 724h388l26 25H280l26-25Z" fill="#74695B"/><path d="M264 749h471v22H264z" fill="#3A332B"/>
+  <path d="M755 650v-91l59-39 54 39v91" stroke="#665B4E" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M757 559h108l-24-46h-60l-24 46Z" fill="#B9824E"/><path d="M774 513c1-38 14-64 36-64s35 26 36 64" fill="#C4925A"/><path d="M790 514c3-17 10-28 20-28s17 11 20 28" fill="#E1B778"/>
+  <path d="m826 465 48-45" stroke="#665B4E" stroke-width="10" stroke-linecap="round"/><path d="m867 428 21 21-15 14-21-21 15-14Z" fill="#B9824E"/>
+  <path d="M153 753h88v20h-88z" fill="#B9824E"/><path d="m164 753 11-41h44l11 41" fill="#D3A15E"/><path d="m176 712 8-30h25l8 30" fill="#E3BB7C"/>
+  <path d="M109 686c20-5 35-20 44-44 6 24 22 40 47 47-25 5-41 21-47 47-6-26-21-42-44-50Z" fill="#7B866F" opacity=".82"/>
+  <path d="M874 780c15-15 22-35 20-61 17 19 37 27 62 23-19 17-26 37-20 62-18-19-38-27-62-24Z" fill="#7B866F" opacity=".82"/>
+  <path d="M117 345c0-20 16-36 36-36s36 16 36 36-16 36-36 36-36-16-36-36Z" fill="#F2EDE5" opacity=".55"/><path d="M153 326v38m-19-19h38" stroke="#9F927F" stroke-width="2"/>
+</svg>
